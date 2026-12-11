@@ -1,0 +1,5 @@
+Natural language processing is a branch of artificial intelligence that helps machines understand and generate human language.
+It is used in chatbots, translation systems, sentiment analysis, and text summarization.
+Organizations apply NLP to analyze customer feedback, classify emails, detect fake news, and extract important information from documents.
+The most effective NLP systems combine language rules, statistical methods, and deep learning models.
+A word cloud is a visual representation that shows the most frequent words in a document, making themes easier to spot at a glance.
