@@ -1,0 +1,55 @@
+# Machine Learning Laboratory Experiments
+
+### Experiment 1 – Introduction to Machine Learning Workflow and Dataset Understanding
+Load and explore the Iris dataset using Pandas and Scikit-learn. Identify input features 
+and target variables, check missing values, perform basic data analysis, and split the dataset into training and testing sets.
+
+### Experiment 2 – Simple Linear Regression
+Implement Simple Linear Regression using students' study hours and examination scores. 
+Train the model, predict scores for unseen data, visualize the regression line, and evaluate performance using MAE, MSE, RMSE, and R² score.
+
+### Experiment 3 – Multiple Linear Regression
+Implement Multiple Linear Regression to predict house prices using multiple features such as area, bedrooms, bathrooms, 
+age, parking, and distance from the metro. Train the model, generate predictions, interpret coefficients, and evaluate its performance using regression metrics.
+
+### Experiment 4 – Feature Scaling using Standardization
+Apply feature scaling using StandardScaler to standardize the input features of the house price dataset. 
+Train and compare Multiple Linear Regression models using original and standardized features to understand the effect of scaling on 
+model coefficients and performance.
+
+### Experiment 5 – Ridge and Lasso Regularization
+Implement polynomial regression models to understand underfitting, good fitting, and overfitting. 
+Apply Ridge (L2) and Lasso (L1) regularization to control model complexity, reduce overfitting, and observe how 
+regularization affects model coefficients and predictions.
+
+### Experiment 6 – Implementation and Comparison of Classification Algorithms
+Load and preprocess the Pima Indians Diabetes dataset by handling missing values, invalid zero values, duplicates, 
+and outliers. Implement Logistic Regression, K-Nearest Neighbours (KNN), and Gaussian Naive Bayes, then compare their classification performance using accuracy.
+
+### Experiment 7 – Decision Tree Classification using ID3
+Implement the ID3 Decision Tree algorithm using the Play Tennis dataset. Calculate Entropy and Information 
+Gain to select the best splitting attributes, construct the decision tree, classify new observations, and evaluate prediction accuracy.
+
+### Experiment 8 – Evaluation of Classification Models
+Implement Decision Tree and Gaussian Naive Bayes classifiers using the Breast Cancer dataset. 
+Evaluate and compare both models using a Confusion Matrix, Accuracy, Precision, Recall, F1-score, ROC Curve, and AUC.
+
+### Experiment 9 – Support Vector Machine (SVM) for Classification
+Implement Linear SVM and RBF Kernel SVM using the Social Network Ads dataset to predict customer 
+purchasing behaviour. Apply feature scaling, understand hyperplanes, margins, and support vectors, and 
+compare both models using classification metrics and ROC-AUC.
+
+### Experiment 10 – Implementation and Evaluation of K-Means Clustering
+Apply K-Means clustering to a customer-segmentation-style dataset to form clusters and identify their centroids. 
+Visualize the clusters, determine a suitable number of clusters using the Elbow Method, and 
+evaluate clustering quality using Silhouette Score and Davies-Bouldin Index (DBI).
+
+### Experiment 11 – Hierarchical Clustering and Dimensionality Reduction using PCA
+Implement Agglomerative Hierarchical Clustering using Single Linkage and Complete Linkage methods. 
+Generate and compare dendrograms, standardize the features, 
+apply Principal Component Analysis (PCA) to reduce the data to two dimensions, and visualize the clustering results.
+
+### Experiment 12 – Implementation of Q-Learning for a Game-Playing Agent
+Implement a Q-Learning agent in the 4×4 Frozen Lake environment to learn how to reach the goal through rewards and penalties. 
+Initialize and update the Q-table, use the Epsilon-Greedy strategy for action selection, 
+evaluate the agent's success rate, and observe the effects of different learning parameters.
